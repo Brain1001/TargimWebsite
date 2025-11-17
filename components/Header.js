@@ -29,18 +29,17 @@ export default function Header() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <a href="#hero" className="flex items-center gap-3" onClick={(e) => scrollToSection(e, '#hero')}>
-            <div className="relative w-16 h-16 sm:w-20 sm:h-20">
+          <a href="#hero" className="flex items-center" onClick={(e) => scrollToSection(e, '#hero')}>
+            <div className="relative w-20 h-20 sm:w-24 sm:h-24">
               <Image
                 src="/images/logo.png"
                 alt="ИК ТЭС логотип"
                 fill
                 className="object-contain"
                 priority
-                sizes="80px"
+                sizes="96px"
               />
             </div>
-            <span className="text-white text-xl font-bold hidden sm:block">ИК ТЭС</span>
           </a>
 
           {/* Desktop Navigation */}
@@ -50,7 +49,7 @@ export default function Header() {
                 key={item.name}
                 href={item.href}
                 onClick={(e) => scrollToSection(e, item.href)}
-                className="text-text-gray hover:text-accent-orange transition-colors duration-300 text-sm font-medium"
+                className="text-white hover:text-accent-orange transition-colors duration-300 text-base font-semibold"
               >
                 {item.name}
               </a>
@@ -59,19 +58,19 @@ export default function Header() {
 
           {/* Contact Info - Desktop */}
           <div className="hidden xl:flex items-center gap-6">
-            <a href="tel:+79991234567" className="flex items-center gap-2 text-text-gray hover:text-accent-orange transition-colors">
-              <Phone size={18} />
-              <span className="text-sm">+7 (999) 123-45-67</span>
+            <a href="tel:+79991234567" className="flex items-center gap-2 text-white hover:text-accent-orange transition-colors">
+              <Phone size={20} />
+              <span className="text-base font-medium">+7 (999) 123-45-67</span>
             </a>
-            <a href="mailto:info@ik-tes.ru" className="flex items-center gap-2 text-text-gray hover:text-accent-orange transition-colors">
-              <Mail size={18} />
-              <span className="text-sm">info@ik-tes.ru</span>
+            <a href="mailto:info@ik-tes.ru" className="flex items-center gap-2 text-white hover:text-accent-orange transition-colors">
+              <Mail size={20} />
+              <span className="text-base font-medium">info@ik-tes.ru</span>
             </a>
           </div>
 
           {/* CTA Button - Desktop */}
           <div className="hidden lg:block">
-            <Button variant="secondary" className="text-sm">
+            <Button variant="secondary" className="text-base">
               Заказать звонок
             </Button>
           </div>
@@ -98,7 +97,7 @@ export default function Header() {
                   key={item.name}
                   href={item.href}
                   onClick={(e) => scrollToSection(e, item.href)}
-                  className="text-text-gray hover:text-accent-orange transition-colors duration-300 text-base font-medium py-2"
+                  className="text-white hover:text-accent-orange transition-colors duration-300 text-lg font-semibold py-2"
                 >
                   {item.name}
                 </a>
@@ -107,13 +106,13 @@ export default function Header() {
 
             {/* Contact Info - Mobile */}
             <div className="flex flex-col gap-3 pt-4 border-t border-primary-dark">
-              <a href="tel:+79991234567" className="flex items-center gap-2 text-text-gray hover:text-accent-orange transition-colors">
-                <Phone size={18} />
-                <span className="text-sm">+7 (999) 123-45-67</span>
+              <a href="tel:+79991234567" className="flex items-center gap-2 text-white hover:text-accent-orange transition-colors">
+                <Phone size={20} />
+                <span className="text-base font-medium">+7 (999) 123-45-67</span>
               </a>
-              <a href="mailto:info@ik-tes.ru" className="flex items-center gap-2 text-text-gray hover:text-accent-orange transition-colors">
-                <Mail size={18} />
-                <span className="text-sm">info@ik-tes.ru</span>
+              <a href="mailto:info@ik-tes.ru" className="flex items-center gap-2 text-white hover:text-accent-orange transition-colors">
+                <Mail size={20} />
+                <span className="text-base font-medium">info@ik-tes.ru</span>
               </a>
             </div>
 
