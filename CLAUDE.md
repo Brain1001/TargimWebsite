@@ -119,6 +119,10 @@ ik-tes/
 
 ### Section 1: Hero
 - **Background:** Dramatic excavator photo (golden hour/drone shot) with dark overlay
+  - **IMPORTANT:** Header and Hero share the same background image - they should appear as one unified section
+  - Header overlays on top of Hero background (position: fixed with transparent/semi-transparent background)
+  - Background image should extend from top of page (behind Header) through entire Hero section
+  - When Hero background image is added, Header should have `bg-transparent` or `bg-primary-dark/80` with `backdrop-blur-sm` to maintain readability while showing the background through
 - **Content:**
   - Large heading: "Земляные работы любой сложности"
   - Subheading: "От разметки до вывоза грунта"
