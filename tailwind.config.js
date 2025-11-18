@@ -14,7 +14,7 @@ module.exports = {
         'accent-orange-dark': '#E07B3C',
         'accent-orange-light': '#FFB27D',
         'text-white': '#FFFFFF',
-        'text-gray': '#CCCCCC',
+        'text-gray': '#DDDDDD',
         'bg-light': '#F5F5F5',
       },
       fontFamily: {
